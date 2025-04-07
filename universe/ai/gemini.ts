@@ -1,0 +1,14 @@
+import { GoogleGenAI } from "@google/genai"
+
+
+export const Gemini = {
+    instance: new GoogleGenAI({ apiKey: String(process.env.GOOGLE_GENAI_API_KEY) }),
+    GenerateContent: async (prompt: string, config: Record<string, any>) => {
+        const response = await Gemini.instance.models.generateContent({
+            model: "gemini-2.0-flash",
+            contents: prompt,
+            config
+        });
+        return response.text;
+    }
+};
