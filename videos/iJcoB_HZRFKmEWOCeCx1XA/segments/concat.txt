@@ -1,0 +1,4 @@
+file '/home/minl/Github/ALAI/videos/iJcoB_HZRFKmEWOCeCx1XA/segments/segment0.mp4'
+file '/home/minl/Github/ALAI/videos/iJcoB_HZRFKmEWOCeCx1XA/segments/segment1.mp4'
+file '/home/minl/Github/ALAI/videos/iJcoB_HZRFKmEWOCeCx1XA/segments/segment2.mp4'
+file '/home/minl/Github/ALAI/videos/iJcoB_HZRFKmEWOCeCx1XA/segments/segment3.mp4'
